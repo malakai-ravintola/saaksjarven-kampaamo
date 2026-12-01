@@ -1,0 +1,483 @@
+<!doctype html>
+<html lang="fi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta property="og:title" content="Sääksjärven Parturi-Kampaamo">
+<meta property="og:description" content="Parturi-kampaamo ja kynnet Sääksjärvellä, Lempäälässä. Varaa aika Timmasta.">
+<meta property="og:image" content="img/work02.jpg">
+<link rel="icon" href="img/logo.png">
+<title>Sääksjärven Parturi-Kampaamo</title>
+<meta name="description" content="Parturi-kampaamo Sääksjärvellä, Lempäälässä. Leikkaukset, värjäykset, raidat, permanentit ja juhlakampaukset. Varaa aika Timmasta.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&family=Manrope:wght@400;500;600;700&display=swap">
+<style>
+/* Layout: porcelain page, ink header band, asymmetric hero with photo stack, sections separated by generous whitespace */
+/* Layout: glossy light-pink salon with a faint pattern of salon tools, old-gold accents */
+:root{
+  --bg:#fdf6f7; --surface:#ffffff; --ink:#2b2326; --muted:#75666a; --line:#f0dde2;
+  --accent:#a8823a; --accent-ink:#1d1719; --brass:#b08a3e; --lilac:#f9e8ec; --band:#f6e1e6; --band-ink:#2b2326; --s1:rgba(255,255,255,.75); --s2:rgba(255,255,255,.55); --s3:rgba(255,255,255,.3); --s4:rgba(255,255,255,.5);
+  --gold-grad:linear-gradient(100deg,#b8893f 0%,#f3dc9c 45%,#c99a4c 70%,#f0d48e 100%);
+  --gold-text:linear-gradient(100deg,#9c7230 0%,#c9a050 45%,#a67a35 70%,#c39a4a 100%);
+  --pattern:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22240%22%20height%3D%22240%22%20viewBox%3D%220%200%20240%20240%22%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23c9a35a%22%20stroke-width%3D%221.6%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20opacity%3D%22.34%22%3E%3Cg%20transform%3D%22translate%2830%2030%29%20rotate%28-20%29%22%3E%3Ccircle%20cx%3D%226%22%20cy%3D%2230%22%20r%3D%226%22/%3E%3Ccircle%20cx%3D%2222%22%20cy%3D%2230%22%20r%3D%226%22/%3E%3Cpath%20d%3D%22M10%2025%20L30%200%20M18%2025%20L-2%200%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%28150%2020%29%20rotate%2815%29%22%3E%3Crect%20x%3D%220%22%20y%3D%220%22%20width%3D%2244%22%20height%3D%228%22%20rx%3D%222%22/%3E%3Cpath%20d%3D%22M4%208v12M9%208v12M14%208v12M19%208v12M24%208v12M29%208v12M34%208v12M39%208v12%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%2895%2095%29%20rotate%28-10%29%22%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%2212%22%20r%3D%2211%22/%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%2212%22%20r%3D%224%22/%3E%3Cpath%20d%3D%22M20%205h22v14H20M42%207v10M12%2023l-3%2020h7l2-18%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%2825%20150%29%20rotate%2830%29%22%3E%3Cpath%20d%3D%22M0%200h26%22/%3E%3Crect%20x%3D%2226%22%20y%3D%22-5%22%20width%3D%2224%22%20height%3D%2210%22%20rx%3D%225%22/%3E%3Cpath%20d%3D%22M29%20-9v4M34%20-9v4M39%20-9v4M44%20-9v4M29%205v4M34%205v4M39%205v4M44%205v4%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%28170%20140%29%20rotate%28-25%29%22%3E%3Cpath%20d%3D%22M0%206h28M28%206c0-6%204-8%2020-8v10c-12%200-20%200-20-2z%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%28185%20200%29%20rotate%2812%29%22%3E%3Crect%20x%3D%220%22%20y%3D%2212%22%20width%3D%2218%22%20height%3D%2218%22%20rx%3D%224%22/%3E%3Cpath%20d%3D%22M5%2012V0h8v12%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%28120%20200%29%22%3E%3Cpath%20d%3D%22M0%20-5v10M-5%200h10%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%2870%2070%29%22%3E%3Cpath%20d%3D%22M0%20-3v6M-3%200h6%22/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+  --display:"Jost", "Futura", "Century Gothic", Arial, sans-serif;
+  --body:"Manrope", "Helvetica Neue", Arial, sans-serif;
+  --radius:6px; --max:1160px;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#1d1719; --surface:#261f21; --ink:#f5ecee; --muted:#b8a9ad; --line:#3a2f32;
+  --accent:#d8b56a; --accent-ink:#1d1719; --brass:#d8b56a; --lilac:#2f2427; --band:#2a2023; --band-ink:#f5ecee; --s1:rgba(255,235,240,.06); --s2:rgba(255,235,240,.04); --s3:rgba(255,255,255,.02); --s4:rgba(255,255,255,.04); --gold-text:linear-gradient(100deg,#b8893f 0%,#f3dc9c 45%,#c99a4c 70%,#f0d48e 100%); --pattern:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22240%22%20height%3D%22240%22%20viewBox%3D%220%200%20240%20240%22%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23d4af6a%22%20stroke-width%3D%221.6%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20opacity%3D%22.16%22%3E%3Cg%20transform%3D%22translate%2830%2030%29%20rotate%28-20%29%22%3E%3Ccircle%20cx%3D%226%22%20cy%3D%2230%22%20r%3D%226%22/%3E%3Ccircle%20cx%3D%2222%22%20cy%3D%2230%22%20r%3D%226%22/%3E%3Cpath%20d%3D%22M10%2025%20L30%200%20M18%2025%20L-2%200%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%28150%2020%29%20rotate%2815%29%22%3E%3Crect%20x%3D%220%22%20y%3D%220%22%20width%3D%2244%22%20height%3D%228%22%20rx%3D%222%22/%3E%3Cpath%20d%3D%22M4%208v12M9%208v12M14%208v12M19%208v12M24%208v12M29%208v12M34%208v12M39%208v12%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%2895%2095%29%20rotate%28-10%29%22%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%2212%22%20r%3D%2211%22/%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%2212%22%20r%3D%224%22/%3E%3Cpath%20d%3D%22M20%205h22v14H20M42%207v10M12%2023l-3%2020h7l2-18%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%2825%20150%29%20rotate%2830%29%22%3E%3Cpath%20d%3D%22M0%200h26%22/%3E%3Crect%20x%3D%2226%22%20y%3D%22-5%22%20width%3D%2224%22%20height%3D%2210%22%20rx%3D%225%22/%3E%3Cpath%20d%3D%22M29%20-9v4M34%20-9v4M39%20-9v4M44%20-9v4M29%205v4M34%205v4M39%205v4M44%205v4%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%28170%20140%29%20rotate%28-25%29%22%3E%3Cpath%20d%3D%22M0%206h28M28%206c0-6%204-8%2020-8v10c-12%200-20%200-20-2z%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%28185%20200%29%20rotate%2812%29%22%3E%3Crect%20x%3D%220%22%20y%3D%2212%22%20width%3D%2218%22%20height%3D%2218%22%20rx%3D%224%22/%3E%3Cpath%20d%3D%22M5%2012V0h8v12%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%28120%20200%29%22%3E%3Cpath%20d%3D%22M0%20-5v10M-5%200h10%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%2870%2070%29%22%3E%3Cpath%20d%3D%22M0%20-3v6M-3%200h6%22/%3E%3C/g%3E%3C/g%3E%3C/svg%3E"); color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#1d1719; --surface:#261f21; --ink:#f5ecee; --muted:#b8a9ad; --line:#3a2f32;
+  --accent:#d8b56a; --accent-ink:#1d1719; --brass:#d8b56a; --lilac:#2f2427; --band:#2a2023; --band-ink:#f5ecee; --s1:rgba(255,235,240,.06); --s2:rgba(255,235,240,.04); --s3:rgba(255,255,255,.02); --s4:rgba(255,255,255,.04); --gold-text:linear-gradient(100deg,#b8893f 0%,#f3dc9c 45%,#c99a4c 70%,#f0d48e 100%); --pattern:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22240%22%20height%3D%22240%22%20viewBox%3D%220%200%20240%20240%22%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23d4af6a%22%20stroke-width%3D%221.6%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20opacity%3D%22.16%22%3E%3Cg%20transform%3D%22translate%2830%2030%29%20rotate%28-20%29%22%3E%3Ccircle%20cx%3D%226%22%20cy%3D%2230%22%20r%3D%226%22/%3E%3Ccircle%20cx%3D%2222%22%20cy%3D%2230%22%20r%3D%226%22/%3E%3Cpath%20d%3D%22M10%2025%20L30%200%20M18%2025%20L-2%200%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%28150%2020%29%20rotate%2815%29%22%3E%3Crect%20x%3D%220%22%20y%3D%220%22%20width%3D%2244%22%20height%3D%228%22%20rx%3D%222%22/%3E%3Cpath%20d%3D%22M4%208v12M9%208v12M14%208v12M19%208v12M24%208v12M29%208v12M34%208v12M39%208v12%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%2895%2095%29%20rotate%28-10%29%22%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%2212%22%20r%3D%2211%22/%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%2212%22%20r%3D%224%22/%3E%3Cpath%20d%3D%22M20%205h22v14H20M42%207v10M12%2023l-3%2020h7l2-18%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%2825%20150%29%20rotate%2830%29%22%3E%3Cpath%20d%3D%22M0%200h26%22/%3E%3Crect%20x%3D%2226%22%20y%3D%22-5%22%20width%3D%2224%22%20height%3D%2210%22%20rx%3D%225%22/%3E%3Cpath%20d%3D%22M29%20-9v4M34%20-9v4M39%20-9v4M44%20-9v4M29%205v4M34%205v4M39%205v4M44%205v4%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%28170%20140%29%20rotate%28-25%29%22%3E%3Cpath%20d%3D%22M0%206h28M28%206c0-6%204-8%2020-8v10c-12%200-20%200-20-2z%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%28185%20200%29%20rotate%2812%29%22%3E%3Crect%20x%3D%220%22%20y%3D%2212%22%20width%3D%2218%22%20height%3D%2218%22%20rx%3D%224%22/%3E%3Cpath%20d%3D%22M5%2012V0h8v12%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%28120%20200%29%22%3E%3Cpath%20d%3D%22M0%20-5v10M-5%200h10%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%2870%2070%29%22%3E%3Cpath%20d%3D%22M0%20-3v6M-3%200h6%22/%3E%3C/g%3E%3C/g%3E%3C/svg%3E"); color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--band)}
+a{color:inherit}
+.wrap{max-width:var(--max);margin-inline:auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--display);font-weight:500;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(2rem,4.5vw,3.1rem)}
+.eyebrow{font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);font-weight:600;margin:0 0 .8rem}
+.btn{display:inline-flex;align-items:center;gap:.5rem;padding:.85rem 1.4rem;border-radius:999px;font-weight:600;text-decoration:none;font-size:.95rem;border:1px solid transparent;transition:transform .15s ease,background .15s ease}
+.btn:hover{transform:translateY(-1px)}
+.btn:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.btn-primary{background:var(--accent);color:var(--accent-ink)}
+.btn-ghost{border-color:currentColor}
+svg.i{width:18px;height:18px;flex:none}
+
+/* header */
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--band);color:var(--band-ink)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-block:.7rem}
+.brand{display:flex;align-items:center;gap:.7rem;text-decoration:none;min-width:0}
+.mono{font-family:var(--display);font-size:1.5rem;line-height:1;display:inline-grid;grid-template-columns:auto auto auto;align-items:center;letter-spacing:-.02em}
+.mono i{font-style:normal;font-size:1.9rem;font-weight:300;opacity:.6;margin-inline:.05em;transform:translateY(-.02em)}
+.brand span.n{font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+nav ul{display:flex;gap:1.6rem;list-style:none;margin:0;padding:0;font-size:.9rem}
+nav a{text-decoration:none;opacity:.85}
+nav a:hover{opacity:1;text-decoration:underline;text-underline-offset:4px}
+header .btn{padding:.55rem 1.05rem;font-size:.85rem;background:var(--band-ink);color:var(--band)}
+@media (max-width:860px){nav{display:none}.brand span.n{display:none}}
+
+/* hero */
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(2rem,5vw,4.5rem);align-items:center;padding-block:clamp(2.5rem,6vw,5rem)}
+.hero h1{font-size:clamp(2.6rem,6.4vw,5.2rem);letter-spacing:-.01em}
+.hero h1 em{font-style:italic;color:var(--accent)}
+.hero p.lead{font-size:1.12rem;color:var(--muted);max-width:34rem;margin:1.3rem 0 1.8rem}
+.cta{display:flex;flex-wrap:wrap;gap:.8rem}
+.awards{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:2.2rem}
+.award{display:flex;align-items:center;gap:.7rem;padding:.55rem .95rem .55rem .6rem;border:1px solid var(--line);border-radius:999px;background:var(--surface);font-size:.82rem;line-height:1.25}
+.award b{display:block;font-weight:600}
+.award .stars{color:var(--accent);letter-spacing:.05em;font-size:.8rem}
+.seal{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--band);color:var(--band-ink);font-family:var(--display);font-size:.78rem;font-weight:600;flex:none}
+.seal.l{background:var(--lilac);color:var(--ink)}
+.stack{position:relative;display:grid;grid-template-columns:repeat(6,1fr);grid-template-rows:repeat(6,minmax(0,1fr));aspect-ratio:1/1.05;max-width:100%}
+.stack img{width:100%;height:100%;object-fit:cover;display:block;border-radius:var(--radius)}
+.stack .a{grid-column:1/5;grid-row:1/6}
+.stack .b{grid-column:4/7;grid-row:3/7;border:6px solid var(--bg);border-radius:8px;overflow:hidden}
+.stack .b img{border-radius:2px}
+@media (max-width:800px){.hero .wrap{grid-template-columns:1fr}.stack{max-width:520px}}
+
+section{padding-block:clamp(3.5rem,8vw,6.5rem)}
+.sec-head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:1rem 2rem;margin-bottom:2.4rem}
+.sec-head p{color:var(--muted);max-width:30rem;margin:0}
+
+/* services */
+#palvelut{background:var(--surface);border-block:1px solid var(--line)}
+.tabs{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.8rem}
+.tab{font:inherit;font-size:.88rem;padding:.5rem 1rem;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}
+.tab[aria-selected="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.svc-grid{columns:2;column-gap:3.5rem}
+@media (max-width:760px){.svc-grid{columns:1}}
+.cat .rows{columns:2;column-gap:3.5rem}
+.cat .row{break-inside:avoid}
+@media (max-width:760px){.cat .rows{columns:1}}
+.tab{font-family:var(--body);text-transform:uppercase;letter-spacing:.1em;font-size:.76rem;padding:.6rem 1.05rem;border-radius:2px;transition:background .15s,color .15s}
+.tab:hover{border-color:var(--accent);color:var(--accent)}
+.tab[aria-selected="true"]{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.tab:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.tabs{gap:.45rem;margin-bottom:.4rem}
+.jump{display:flex;flex-wrap:wrap;gap:.45rem;margin-bottom:1rem}
+.jump a{font-size:.82rem;padding:.4rem .85rem;border:1px solid var(--line);border-radius:999px;text-decoration:none;color:var(--muted)}
+.jump a:hover{color:var(--accent);border-color:var(--accent)}
+.cat h3{font-size:1.5rem;margin:0 0 .4rem;padding-top:1.8rem}
+.row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.3rem 1rem;padding:.95rem 0;border-bottom:1px solid var(--line)}
+.row .nm{font-weight:500}
+.row .ds{grid-column:1/-1;color:var(--muted);font-size:.88rem;margin-top:-.2rem}
+.row .pr{font-variant-numeric:tabular-nums;font-weight:600;white-space:nowrap;text-align:right}
+.row .du{color:var(--muted);font-size:.82rem;font-weight:400;display:block}
+.empty{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:1.5rem;align-items:center;padding:2rem;border:1px dashed var(--line);border-radius:8px}
+.empty p{margin:.3rem 0 0;color:var(--muted)}
+@media (max-width:640px){.empty{grid-template-columns:1fr}}
+.note{font-size:.85rem;color:var(--muted);margin-top:1.4rem}
+
+/* gallery */
+.gallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.gallery figure{margin:0;overflow:hidden;border-radius:var(--radius);aspect-ratio:4/5;background:var(--line)}
+.gallery img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s ease}
+.gallery figure:hover img{transform:scale(1.04)}
+@media (prefers-reduced-motion:reduce){.gallery img{transition:none}}
+@media (max-width:860px){.gallery{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:520px){.gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}}
+.ig-cta{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem;margin-top:1.8rem;padding:1.3rem 1.5rem;background:var(--lilac);border-radius:8px}
+.ig-cta strong{font-family:var(--display);font-size:1.35rem;font-weight:500}
+
+/* reviews */
+#arvostelut{background:var(--band);color:var(--band-ink)}
+#arvostelut .eyebrow{color:var(--accent)}
+#arvostelut .sec-head p{color:color-mix(in srgb,var(--band-ink) 70%,transparent)}
+.score{display:flex;align-items:baseline;gap:.8rem;font-family:var(--display)}
+.score .big{font-size:clamp(3rem,7vw,4.6rem);line-height:1}
+.score .st{color:var(--accent);font-size:1.4rem;letter-spacing:.08em}
+.rev-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
+@media (max-width:900px){.rev-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:600px){.rev-grid{grid-template-columns:1fr}}
+.rev{border:1px solid color-mix(in srgb,var(--band-ink) 18%,transparent);border-radius:8px;padding:1.4rem;display:flex;flex-direction:column;gap:.7rem;min-width:0}
+.rev .st{color:var(--accent);letter-spacing:.08em;font-size:.95rem}
+.rev blockquote{margin:0;font-family:var(--display);font-size:1.12rem;line-height:1.45}
+.rev footer{font-size:.82rem;color:color-mix(in srgb,var(--band-ink) 65%,transparent);margin-top:auto}
+.badges{display:flex;flex-wrap:wrap;gap:1rem;margin-top:2.2rem}
+.badge{display:flex;align-items:center;gap:1rem;padding:1rem 1.3rem;border-radius:8px;border:1px solid color-mix(in srgb,var(--band-ink) 18%,transparent);flex:1 1 260px}
+.badge .seal{width:52px;height:52px;font-size:1rem}
+.badge small{display:block;opacity:.7;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase}
+.rev-empty{border:1px dashed color-mix(in srgb,var(--band-ink) 25%,transparent);border-radius:8px;padding:2rem;display:flex;flex-wrap:wrap;gap:1rem 2rem;align-items:center;justify-content:space-between}
+.rev-empty p{margin:0;max-width:36rem;opacity:.85}
+#arvostelut .btn-ghost{color:var(--band-ink)}
+
+/* contact */
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,4rem)}
+@media (max-width:760px){.contact{grid-template-columns:1fr}}
+dl.info{display:grid;grid-template-columns:auto minmax(0,1fr);gap:1rem 1.5rem;margin:1.8rem 0 0}
+dl.info dt{font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);padding-top:.2rem}
+dl.info dd{margin:0;font-size:1.05rem}
+.hours{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+.hours td{padding:.75rem 0;border-bottom:1px solid var(--line)}
+.hours td:last-child{text-align:right}
+.hours tr.today td{font-weight:600;color:var(--accent)}
+.contact-card{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:clamp(1.4rem,3vw,2.2rem)}
+.contact-card h3{font-size:1.6rem;margin-bottom:.6rem}
+
+footer.site{border-top:1px solid var(--line);padding-block:2rem;color:var(--muted);font-size:.85rem}
+footer.site .wrap{display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between;align-items:center}
+footer.site a{text-decoration:none}
+footer.site a:hover{text-decoration:underline}
+
+/* salon theme */
+body{background:
+  radial-gradient(1100px 520px at 85% -8%,var(--s1),transparent 60%),
+  radial-gradient(900px 480px at -10% 45%,var(--s2),transparent 60%),
+  linear-gradient(160deg,var(--s3) 0%,rgba(255,255,255,0) 40%,var(--s3) 70%,rgba(255,255,255,0) 100%),
+  var(--pattern) 0 0/240px 240px,
+  var(--bg);background-attachment:fixed,fixed,fixed,scroll,scroll}
+.btn-primary,header .btn,.tab[aria-selected="true"]{background:var(--gold-grad)!important;color:#1d1719!important;border-color:transparent!important;box-shadow:0 6px 20px rgba(184,137,63,.22),inset 0 1px 0 var(--s2)}
+.hero h1 em,.ig-cta strong{background:var(--gold-text);-webkit-background-clip:text;background-clip:text;color:transparent}
+.seal{background:var(--gold-grad)!important;color:#1d1719!important}
+.cat h3{border-bottom-color:var(--brass)!important}
+#palvelut{background:color-mix(in srgb,var(--surface) 82%,transparent)!important;backdrop-filter:blur(2px);border-color:var(--line)}
+.award,.contact-card,.ig-cta{background:linear-gradient(160deg,var(--s4),rgba(255,255,255,0) 60%),var(--surface)}
+.ig-cta{background:linear-gradient(160deg,var(--s4),rgba(255,255,255,0) 60%),var(--lilac)}
+h1,h2,h3{font-family:var(--display);font-weight:400;letter-spacing:-.01em}
+h2{text-transform:uppercase;letter-spacing:.06em;font-weight:400;font-size:clamp(1.8rem,3.6vw,2.6rem)}
+.hero h1{font-weight:300;line-height:1.02}
+.hero h1 em{font-style:normal;font-weight:500;color:var(--accent)}
+.eyebrow{color:var(--brass);font-family:var(--body);letter-spacing:.2em}
+.mono{color:var(--band-ink);font-family:var(--display);font-weight:500;letter-spacing:.04em}
+.mono i{color:var(--brass);opacity:1}
+header{border-bottom:1px solid color-mix(in srgb,var(--brass) 45%,transparent)}
+header .btn{background:var(--accent);color:var(--accent-ink)}
+section+section{position:relative}
+#palvelut{background:var(--surface)}
+.btn{border-radius:2px;text-transform:uppercase;letter-spacing:.12em;font-size:.8rem;padding:.95rem 1.5rem}
+.btn-primary{background:var(--accent);color:var(--accent-ink)}
+.btn-ghost{color:var(--ink);border-color:var(--ink)}
+.award,.badge,.rev,.contact-card{border-radius:var(--radius)}
+.seal{background:var(--accent);color:var(--accent-ink);font-family:var(--display)}
+.seal.l{background:var(--brass);color:#fff}
+.cat h3{font-size:1.05rem;text-transform:uppercase;letter-spacing:.14em;font-weight:500;color:var(--accent);border-bottom:1px solid var(--accent);padding-bottom:.6rem;margin-bottom:.2rem}
+.row .nm{font-weight:500}
+.row .pr{color:var(--ink);font-weight:700}
+.row{border-bottom:1px dotted var(--line)}
+.jump a{border-radius:2px}
+.jump a:hover{color:var(--accent);border-color:var(--accent)}
+.gallery figure{border-radius:2px}
+.ig-cta{background:var(--lilac);border-radius:var(--radius)}
+.ig-cta strong{font-family:var(--display);font-weight:500;color:var(--accent)}
+#arvostelut{background:var(--band);color:var(--band-ink)}
+#arvostelut h2,#arvostelut .score .big{color:var(--band-ink)}
+#arvostelut .eyebrow,#arvostelut .st{color:var(--brass)}
+#arvostelut .seal.l{background:var(--brass)}
+#arvostelut .seal{background:var(--band-ink);color:var(--band)}
+.score .big{font-family:var(--display);font-weight:300}
+.contact-card h3{font-size:1.05rem;text-transform:uppercase;letter-spacing:.14em;color:var(--accent);font-weight:500;margin-bottom:1rem}
+.hours tr.today td{color:var(--accent)}
+nav a:hover{color:var(--brass)}
+.award .stars{color:var(--brass)}
+#arvostelut .btn-ghost{color:var(--band-ink);border-color:var(--band-ink)}
+.logo{display:block;height:76px;aspect-ratio:600/467;background:var(--band-ink);-webkit-mask:url(img/logo.png) center/contain no-repeat;mask:url(img/logo.png) center/contain no-repeat}
+header .wrap{padding-block:.45rem}
+@media (max-width:860px){.logo{height:62px}}
+</style>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"HairSalon","name":"Sääksjärven Parturi-Kampaamo","address":{"@type":"PostalAddress","streetAddress":"Tampereentie 414","postalCode":"33880","addressLocality":"Lempäälä","addressCountry":"FI"},"telephone":"+35833670968","url":"https://timma.fi/yritys/saaksjarven-parturi-kampaamo","sameAs":["https://www.instagram.com/shahlahair/","https://www.instagram.com/zahra.n4ils/"],"aggregateRating":{"@type":"AggregateRating","ratingValue":"5.0","reviewCount":"169"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"10:00","closes":"18:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"10:00","closes":"17:00"}]}
+</script>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Sääksjärven Parturi-Kampaamo, etusivulle"><span class="logo" role="img" aria-label="S/H Sääksjärven Parturi-Kampaamo"></span></a>
+    <nav aria-label="Päävalikko"><ul>
+      <li><a href="#palvelut">Palvelut &amp; hinnat</a></li>
+      <li><a href="#tyot">Töitämme</a></li>
+      <li><a href="#kynnet">Kynnet</a></li>
+      <li><a href="#arvostelut">Arvostelut</a></li>
+      <li><a href="#yhteystiedot">Yhteystiedot</a></li>
+    </ul></nav>
+    <a class="btn" href="https://timma.fi/yritys/saaksjarven-parturi-kampaamo" target="_blank" rel="noopener">Varaa aika</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero" style="padding-block:0">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Parturi-kampaamo · Sääksjärvi, Lempäälä</p>
+      <h1>Hiukset, joista <em>tulee hyvä mieli</em></h1>
+      <p class="lead">Shahla Hasanin parturi-kampaamo Tampereentien varrella. Leikkaukset, värit ja raidat, vaalennukset, permanentit, juhla- ja hääkampaukset sekä kynnet ja jalkahoidot huolella ja ajan kanssa.</p>
+      <div class="cta">
+        <a class="btn btn-primary" href="https://timma.fi/yritys/saaksjarven-parturi-kampaamo" target="_blank" rel="noopener">
+          <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>
+          Varaa aika Timmasta</a>
+        <a class="btn btn-ghost" href="#palvelut">Katso hinnasto</a>
+      </div>
+      <div class="awards" aria-label="Timma-palkinnot">
+        <div class="award"><span class="seal">26</span><span><b>Asiakkaiden suosikki 2026</b><span class="stars">★★★★★</span> Timma · Parhaat arvostelut</span></div>
+        <div class="award"><span class="seal l">25</span><span><b>Asiakkaiden suosikki 2025</b><span class="stars">★★★★★</span> Timma · Parhaat arvostelut</span></div>
+      </div>
+    </div>
+    <div class="stack">
+      <img class="a" src="img/work02.jpg" alt="Vaaleat kiharat puoliksi ylös kammattuna">
+      <figure class="b" style="margin:0"><img src="img/work04.jpg" alt="Kuparinruskeat, kerroksittain leikatut pitkät hiukset"></figure>
+    </div>
+  </div>
+</section>
+
+<section id="palvelut">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><p class="eyebrow">Palvelut &amp; hinnat</p><h2>Hinnasto</h2></div>
+      <p>Hinnat ja kestot ovat samat kuin Timman ajanvarauksessa. Varaa aika suoraan Timmasta, niin näet vapaat ajat heti.</p>
+    </div>
+    <div id="svc"></div>
+    <p class="note">Lopullinen hinta voi vaihdella hiusten pituuden ja paksuuden mukaan. Kysy rohkeasti, jos et ole varma mikä palvelu sopii sinulle.</p>
+  </div>
+</section>
+
+<section id="tyot">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><p class="eyebrow">Töitämme</p><h2>Suoraan tuolista</h2></div>
+      <p>Kuvat ovat oikeilta asiakkailta salongilta. Lisää töitä ja ennen–jälkeen-videoita löydät Instagramista.</p>
+    </div>
+    <div class="gallery">
+      <figure><img loading="lazy" src="img/work01.jpg" alt="Tuhkanvaalea porrastettu polkka"></figure>
+      <figure><img loading="lazy" src="img/work06.jpg" alt="Ruskeat hiukset vaaleilla raidoilla ja kiharoilla"></figure>
+      <figure><img loading="lazy" src="img/work08.jpg" alt="Juhlakampaus nutturalla ja helmikoristeilla"></figure>
+      <figure><img loading="lazy" src="img/work12.jpg" alt="Kirkkaanpunainen värjäys"></figure>
+      <figure><img loading="lazy" src="img/work03.jpg" alt="Tummat luonnonkiharat"></figure>
+      <figure><img loading="lazy" src="img/work11.jpg" alt="Hääkampaus vaaleilla kiharoilla ja hiuskoristeella"></figure>
+      <figure><img loading="lazy" src="img/work05.jpg" alt="Pitkät kullanvaaleat hiukset"></figure>
+      <figure><img loading="lazy" src="img/work09.jpg" alt="Mahonginpunainen suora polkka"></figure>
+      <figure><img loading="lazy" src="img/work07.jpg" alt="Vaaleat raidat ja laineet"></figure>
+      <figure><img loading="lazy" src="img/work13.jpg" alt="Juhlakampaus sivulta"></figure>
+      <figure><img loading="lazy" src="img/work10.jpg" alt="Vaaleat laineikkaat hiukset"></figure>
+      <figure><img loading="lazy" src="img/work04.jpg" alt="Kuparinruskea pitkä kerrosleikkaus"></figure>
+    </div>
+    <div class="ig-cta">
+      <div><strong>@shahlahair</strong><br><span style="color:var(--muted)">Seuraa Instagramissa – uusia töitä viikoittain</span></div>
+      <a class="btn btn-primary" href="https://www.instagram.com/shahlahair/" target="_blank" rel="noopener">
+        <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+        Avaa Instagram</a>
+    </div>
+  </div>
+</section>
+
+<section id="kynnet" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><p class="eyebrow">Kynnet</p><h2>Kynsistudio</h2></div>
+      <p>Geelilakkaukset, rakenne- ja geelikynnet sekä designit ja kuviot. Katso hinnat hinnaston kohdasta Kädet ja kynnet.</p>
+    </div>
+    <div class="gallery">
+      <figure><img loading="lazy" src="img/nail01.jpg" alt="Ranskalainen manikyyri kukkadesignilla"></figure>
+      <figure><img loading="lazy" src="img/nail02.jpg" alt="Nude-kynnet punaisilla kukilla"></figure>
+      <figure><img loading="lazy" src="img/nail03.jpg" alt="Vaaleansininen ranskalainen kärki ja rusetti"></figure>
+      <figure><img loading="lazy" src="img/nail04.jpg" alt="Baby boomer -liukuväri mantelikynsissä"></figure>
+      <figure><img loading="lazy" src="img/nail05.jpg" alt="Vaaleanpunaiset mantelikynnet"></figure>
+      <figure><img loading="lazy" src="img/nail06.jpg" alt="Musta perhosdesign"></figure>
+      <figure><img loading="lazy" src="img/nail07.jpg" alt="Mustat kiemurat ja glitter"></figure>
+      <figure><img loading="lazy" src="img/nail08.jpg" alt="Ruskea ranskalainen kärki ja leopardikuvio"></figure>
+    </div>
+    <div class="ig-cta">
+      <div><strong>@zahra.n4ils</strong><br><span style="color:var(--muted)">Lisää kynsitöitä Instagramissa</span></div>
+      <a class="btn btn-primary" href="https://www.instagram.com/zahra.n4ils/" target="_blank" rel="noopener">
+        <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+        Avaa Instagram</a>
+    </div>
+  </div>
+</section>
+
+<section id="arvostelut">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><p class="eyebrow">Arvostelut</p><h2>Asiakkaat sanovat</h2></div>
+      <p>Arvostelut ovat Timmasta, jossa niitä voivat antaa vain asiakkaat, jotka ovat käyneet palvelussa.</p>
+    </div>
+    <div id="rev"></div>
+    <div class="badges">
+      <div class="badge"><span class="seal">2026</span><span><small>Timma · Parhaat arvostelut</small><b>Asiakkaiden suosikki 2026</b></span></div>
+      <div class="badge"><span class="seal l">2025</span><span><small>Timma · Parhaat arvostelut</small><b>Asiakkaiden suosikki 2025</b></span></div>
+    </div>
+  </div>
+</section>
+
+<section id="yhteystiedot">
+  <div class="wrap contact">
+    <div>
+      <p class="eyebrow">Yhteystiedot</p>
+      <h2>Tervetuloa käymään</h2>
+      <dl class="info">
+        <dt>Osoite</dt><dd>Tampereentie 414<br>33880 Lempäälä</dd>
+        <dt>Puhelin</dt><dd><a href="tel:+35833670968">03 367 0968</a></dd>
+        <dt>Ajanvaraus</dt><dd><a href="https://timma.fi/yritys/saaksjarven-parturi-kampaamo" target="_blank" rel="noopener">timma.fi</a></dd>
+        <dt>Instagram</dt><dd><a href="https://www.instagram.com/shahlahair/" target="_blank" rel="noopener">@shahlahair</a> (hiukset)<br><a href="https://www.instagram.com/zahra.n4ils/" target="_blank" rel="noopener">@zahra.n4ils</a> (kynnet)</dd>
+      </dl>
+      <div class="cta" style="margin-top:2rem">
+        <a class="btn btn-primary" href="https://timma.fi/yritys/saaksjarven-parturi-kampaamo" target="_blank" rel="noopener">Varaa aika</a>
+        <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&query=Tampereentie+414,+33880+Lemp%C3%A4%C3%A4l%C3%A4" target="_blank" rel="noopener">Reittiohjeet</a>
+      </div>
+    </div>
+    <div class="contact-card">
+      <h3>Aukioloajat</h3>
+      <table class="hours" id="hours">
+        <tr><td>Maanantai</td><td>10–18</td></tr>
+        <tr><td>Tiistai</td><td>10–18</td></tr>
+        <tr><td>Keskiviikko</td><td>10–18</td></tr>
+        <tr><td>Torstai</td><td>10–18</td></tr>
+        <tr><td>Perjantai</td><td>10–18</td></tr>
+        <tr><td>Lauantai</td><td>10–17</td></tr>
+        <tr><td>Sunnuntai</td><td>Suljettu</td></tr>
+      </table>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <span>© Sääksjärven Parturi-Kampaamo Shahla Hasan · Tampereentie 414, Lempäälä</span>
+    <span><a href="https://www.instagram.com/shahlahair/" target="_blank" rel="noopener">@shahlahair</a> · <a href="https://www.instagram.com/zahra.n4ils/" target="_blank" rel="noopener">@zahra.n4ils</a> · <a href="https://timma.fi/yritys/saaksjarven-parturi-kampaamo" target="_blank" rel="noopener">Timma</a></span>
+  </div>
+</footer>
+
+<script>
+/* ===== PALVELUT – täytä Timman hinnaston mukaan =====
+   { cat:"Kategoria", items:[ {name:"Palvelu", desc:"", min:45, price:"55 €"} ] } */
+const S = (name, price, desc="") => ({name, price, desc});
+const SERVICES = [
+ {cat:"Leikkaukset", items:[
+  S("Parturileikkaus (lyhyet)",23), S("Parturileikkaus (pitkät)",28),
+  S("Kampaamoleikkaus (lyhyet)",39.9,"Mallinmuutos eri hinta"), S("Kampaamoleikkaus (keskipitkät)",48.9,"Mallinmuutos eri hinta"),
+  S("Kampaamoleikkaus (pitkät)",55,"Mallinmuutos eri hinta"), S("Kampaamoleikkaus (extrapitkät)",70,"Mallinmuutos eri hinta"),
+  S("Kampaamoleikkaus (tasausleikkaus)",30), S("Mallinmuutosleikkaus",59.9,"Hiusten leikkaus uuteen malliin"),
+  S("Koneajo",18.9), S("Otsatukan leikkaus",19), S("Lasten hiustenleikkaus",18,"Hinta vaihtelee iän mukaan")]},
+ {cat:"Värjäykset (yhdellä värillä)", items:[
+  S("Väri (lyhyet)",80), S("Väri (keskipitkät)",110), S("Väri (pitkät)",120), S("Väri (extrapitkät)",128),
+  S("Väri ja leikkaus (lyhyet)",100), S("Väri ja leikkaus (keskipitkät)",110), S("Väri ja leikkaus (pitkät)",120), S("Väri ja leikkaus (extrapitkät)",140),
+  S("Tyviväri",80), S("Tyviväri ja leikkaus",95),
+  S("Vaalennukset (lyhyet)",100), S("Vaalennukset (keskipitkät)",130), S("Vaalennukset (pitkät)",150), S("Vaalennukset (extrapitkät)",180)]},
+ {cat:"Monivärit, raidat & balayage", items:[
+  S("Moniväri ja leikkaus (lyhyet)",110), S("Moniväri ja leikkaus (keskipitkät)",120), S("Moniväri ja leikkaus (pitkät)",130), S("Moniväri ja leikkaus (extrapitkät)",160),
+  S("Raidat (lyhyet)",110,"Niskahiukset leukalinjan yläpuolella"), S("Raidat (keskipitkät)",140,"Hiukset olkapäiden yläpuolella"),
+  S("Raidat (pitkät)",185,"Hiukset lapaluiden yläpuolella"), S("Raidat (extrapitkät)",190,"Hiukset lapaluiden alapuolella"),
+  S("Raidat ja leikkaus (lyhyet)",115), S("Raidat ja leikkaus (keskipitkät)",158), S("Raidat ja leikkaus (pitkät)",200), S("Raidat ja leikkaus (extrapitkät)",250),
+  S("Balayage ja leikkaus, lyhyet hiukset",150), S("Balayage, keskipitkät hiukset",185), S("Balayage ja leikkaus, pitkät hiukset",250), S("Balayage ja leikkaus, extrapitkät hiukset",300)]},
+ {cat:"Permanentit", items:[
+  S("Permanentti (lyhyet)",85), S("Permanentti (keskipitkät)",115,"Osapermanentti eri hinta"), S("Permanentti (pitkät)",135), S("Permanentti (extrapitkät)",140),
+  S("Permanentti ja leikkaus (lyhyet)",100), S("Permanentti ja leikkaus (keskipitkät)",125), S("Permanentti ja leikkaus (pitkät)",135), S("Permanentti ja leikkaus (extrapitkät)",145)]},
+ {cat:"Kampaukset ja meikit", items:[
+  S("Kiharakampaus",45,"Hinta 40–50 €"), S("Nutturakampaus",75,"Hinta 45–75 €"), S("Juhlakampaus",70,"Tyylikäs juhlakampaus kruunaa lookisi!"),
+  S("Hääkampaus",140), S("Kampauksen suunnittelu",25), S("Hiustenpesu ja föönaus",25),
+  S("Päivämeikki",45,"Kevyt, raikas ja heleä päivämeikki"), S("Juhlameikki",70,"Säteilevänä juhliin!"), S("Häämeikki",110), S("Koe-häämeikki",75)]},
+ {cat:"Muut hiuspalvelut", items:[
+  S("Keratiinisuoristus, lyhyet hiukset",230), S("Keratiinisuoristus, keskipitkät hiukset",260), S("Keratiinisuoristus, pitkät hiukset",260), S("Keratiinisuoristus, extrapitkät hiukset",290.9),
+  S("Tehohoito",35)]},
+ {cat:"Kädet ja kynnet", items:[
+  S("Pikamanikyyri",35,"Kynsinauhojen siistiminen ja kynsien viilaus"), S("Geelilakkaus, uudet",50,"Kynsien viilaus ja kynsinauhojen siistiminen"), S("Geelilakkaus, huolto",53),
+  S("Geelikynnet (keskipitkät)",60,"Pituuden lisäys ja kynsinauhojen puhdistus"), S("Geelikynnet (pitkät)",75,"Pituuden lisäys ja kynsinauhojen puhdistus"),
+  S("Rakennekynnet (lyhyet)",55,"Tehdään vain geelillä, ei akryylillä"), S("Uudet rakennekynnet (lyhyet) ja design",69,"Uudet rakennekynnet ja kuvio kynsiin"),
+  S("Uudet rakennekynnet (keskipitkät) ja design",65,"Uudet rakennekynnet ja kuvio kynsiin"), S("Uudet rakennekynnet (pitkät) ja design",79,"Pitkät rakennekynnet ja kuvio kynsiin"),
+  S("Rakennekynnet, huolto ja design",65,"Rakennekynsien huolto ja kuviointi"), S("Geelilakkauksen tai geelikynsien poisto",39,"Vanhan lakan tai vanhojen geelikynsien poisto")]},
+ {cat:"Jalat ja varpaat", items:[
+  S("Varpaankynsien kestolakkaus",30,"Kynsien ja kynsinauhojen kevyt siistiminen"), S("Jalkahoito (vain naisille)",55,"Kylpy, kovettumien poisto, kynsien leikkaus"),
+  S("Spa-jalkahoito (vain naisille)",76,"Kylpy, kuorinta, kovettumien poisto, kynsien leikkaus"), S("Jalkahieronta (vain naisille)",50)]},
+ {cat:"Ripset ja kulmat", items:[
+  S("Ripsien värjäys",12), S("Kulmien värjäys ja muotoilu",25), S("Kasvojen karvanpoisto lankatekniikalla",30)]},
+ {cat:"Parta", items:[
+  S("Parran siistiminen / koneajo",10), S("Parran muotoilu",10,"Koneella"), S("Viiksien muotoilu",5,"Koneella"), S("Parran ja viiksien muotoilu",15,"Koneella")]},
+ {cat:"Päähieronta", items:[ S("Intialainen päähieronta",65) ]}
+];
+const euro = n => (Number.isInteger(n) ? n : n.toFixed(2).replace(".",",")) + " €";
+
+/* ===== ARVOSTELUT – Timman arvosteluista =====
+   { stars:5, text:"...", name:"Etunimi", service:"Palvelu", date:"10/2026" } */
+const REVIEWS = [];
+const RATING = { score:"5,0", count:169 };
+
+const TIMMA = "https://timma.fi/yritys/saaksjarven-parturi-kampaamo";
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+
+function renderServices(){
+  const el = document.getElementById("svc");
+  if(!SERVICES.length){
+    el.innerHTML = `<div class="empty"><div><strong style="font-family:var(--display);font-size:1.4rem;font-weight:500">Koko hinnasto ja vapaat ajat</strong><p>Näet kaikki palvelut, hinnat ja kestot Timman ajanvarauksessa.</p></div><a class="btn btn-primary" href="${TIMMA}" target="_blank" rel="noopener">Avaa hinnasto</a></div>`;
+    return;
+  }
+  const row = s => `<div class="row"><span class="nm">${esc(s.name)}</span><span class="pr">${esc(typeof s.price==="number"?euro(s.price):s.price)}${s.min?`<span class="du">${esc(s.min)} min</span>`:""}</span>${s.desc?`<span class="ds">${esc(s.desc)}</span>`:""}</div>`;
+  const pick = i => {
+    el.querySelectorAll(".tab").forEach((b,j)=>{b.setAttribute("aria-selected",j===i);b.tabIndex=j===i?0:-1});
+    el.querySelectorAll(".cat").forEach((c,j)=>c.hidden=j!==i);
+  };
+  el.innerHTML = `<div class="tabs" role="tablist" aria-label="Palveluryhmät">${SERVICES.map((c,i)=>`<button class="tab" role="tab" id="tab-${i}" aria-controls="cat-${i}" aria-selected="${i===0}" tabindex="${i===0?0:-1}">${esc(c.cat)}</button>`).join("")}</div>`
+   + SERVICES.map((c,i)=>`<div class="cat" id="cat-${i}" role="tabpanel" aria-labelledby="tab-${i}" ${i?"hidden":""}><h3>${esc(c.cat)}</h3><div class="rows">${c.items.map(row).join("")}</div></div>`).join("");
+  const tabs=[...el.querySelectorAll(".tab")];
+  tabs.forEach((b,i)=>{
+    b.addEventListener("click",()=>pick(i));
+    b.addEventListener("keydown",e=>{const d=e.key==="ArrowRight"?1:e.key==="ArrowLeft"?-1:0;if(d){const n=(i+d+tabs.length)%tabs.length;pick(n);tabs[n].focus();}});
+  });
+}
+
+function renderReviews(){
+  const el = document.getElementById("rev");
+  const stars = n => "★★★★★".slice(0,n) + "☆☆☆☆☆".slice(0,5-n);
+  let html = "";
+  if(RATING) html += `<div class="score" style="margin-bottom:2rem"><span class="big">${esc(RATING.score)}</span><span><span class="st">★★★★★</span><br><span style="font-family:var(--body);font-size:.9rem;opacity:.75">${esc(RATING.count)} arvostelua Timmassa</span></span></div>`;
+  if(REVIEWS.length){
+    html += `<div class="rev-grid">${REVIEWS.map(r=>`<article class="rev"><span class="st" aria-label="${r.stars} / 5 tähteä">${stars(r.stars)}</span><blockquote>”${esc(r.text)}”</blockquote><footer>${esc(r.name)}${r.service?` · ${esc(r.service)}`:""}${r.date?` · ${esc(r.date)}`:""}</footer></article>`).join("")}</div>`;
+  } else {
+    html += `<div class="rev-empty"><p>Sääksjärven Parturi-Kampaamo on valittu Timman <strong>Asiakkaiden suosikiksi</strong> sekä 2025 että 2026 parhaiden arvostelujen perusteella. Lue kaikki asiakasarvostelut Timmasta.</p><a class="btn btn-ghost" href="${TIMMA}" target="_blank" rel="noopener">Lue arvostelut</a></div>`;
+  }
+  el.innerHTML = html;
+}
+
+function markToday(){
+  const d = (new Date().getDay()+6)%7;
+  const r = document.querySelectorAll("#hours tr")[d];
+  if(r) r.classList.add("today");
+}
+renderServices(); renderReviews(); markToday();
+</script>
+</body>
+</html>
